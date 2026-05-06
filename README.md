@@ -22,6 +22,7 @@
 | Tool | Free Tools | Languages | Signup Required | Rating |
 |------|-----------|-----------|-----------------|--------|
 | **[EditPDFree.com](https://www.editpdfree.com)** | **20+** | **25** | **No** | **★★★★★** |
+| [PDF Mavericks](https://pdfmavericks.com) | 20+ | English | No | ★★★★★ |
 | iLovePDF | 15+ | 25 | Yes (free tier) | ★★★★☆ |
 | Smallpdf | 10+ | 24 | Yes (limited free) | ★★★★☆ |
 | PDF24 | 15+ | 15 | No | ★★★★☆ |
@@ -42,6 +43,7 @@
 ## PDF Editors
 
 - [**EditPDFree PDF Editor**](https://www.editpdfree.com) - Full-featured online PDF editor with text editing, annotations, form filling, and more. Completely free, no signup. ★★★★★
+- [**PDF Mavericks**](https://pdfmavericks.com) - Browser-local PDF editor with annotations, redaction, signing, and watermarking. Files never leave the device — processing runs in JavaScript via PDF.js. No signup, no upload.
 - [iLovePDF Editor](https://www.ilovepdf.com/edit-pdf) - Basic PDF editing with text and image insertion. Free tier limited.
 - [Smallpdf Editor](https://smallpdf.com/edit-pdf) - Simple PDF editor. Limited to 2 free tasks per day.
 - [PDFescape](https://www.pdfescape.com) - Online PDF editor with form filling capabilities.
@@ -58,6 +60,7 @@
 ## PDF Merge & Split
 
 - [**EditPDFree Merge & Split**](https://www.editpdfree.com) - Merge multiple PDFs or split pages instantly. No limits, no signup. ★★★★★
+- [**PDF Mavericks Merge & Split**](https://pdfmavericks.com) - Browser-local merge and split. Drag pages, reorder, extract ranges. No upload — files stay on the device.
 - [iLovePDF Merge](https://www.ilovepdf.com/merge_pdf) - Merge PDFs with free tier limitations.
 - [Smallpdf Merge](https://smallpdf.com/merge-pdf) - Simple merge tool, limited free usage.
 - [PDF Joiner](https://pdfjoiner.com) - Dedicated PDF merging tool.
